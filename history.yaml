@@ -1,0 +1,69 @@
+schemaVersion: loj-history/v1alpha1
+record:
+  id: rbxfmts7nw
+  label: 民法第四編第五編（明治三十一年法律第九號）
+sources:
+- id: kanpo-18980621
+  kind: promulgation
+  title: 明治三十一年六月二十一日官報號外（国立国会図書館デジタルコレクション pid/2947780）
+  uri: https://dl.ndl.go.jp/pid/2947780/1/10
+  glyphPreservation: preserved
+  fixed: sha256:2f6f3ae03e8081ec252d928cf12e6b78c1749f41471ee91322745050cbd95363 image/jpeg 10コマ; sha256:d1cd033b058278b538ca316832df19201bd696febab79c8ccdc8a605cd2ec47d image/jpeg 11コマ; sha256:d7a7a6b509f2dab1b722210aa057981abbc9cab496be393127b9e1071572da74 image/jpeg 12コマ; sha256:af1d00b5b33772283331d887469c0999c296a9fd861fbc231cc2aaeba524f810 image/jpeg 13コマ; sha256:c35573cc45295bf886f127e4e4361672d1a24158a5dc3de41a8e1c132d2c65a6 image/jpeg 14コマ; sha256:534bc6bf846abbfb0612fe3a8616fd45bf60d1b5ced1c28a297bb1337ccb0db9 image/jpeg 15コマ; sha256:56f245f1d43c5406f15d17a91b81cc6026269f54f9a716bb1e773ee4a84d44e5 image/jpeg 16コマ; sha256:ec01380cce244717c2b749fc8bb1584151a16f127342e6d87d3de554dfde9fed image/jpeg 17コマ; sha256:4fc693486e289a70ca78d0ebe08e38e2f10fb441b7f4b1af63153ae3420d9e85 image/jpeg 18コマ; sha256:67196c5180f2f8514ec353e1fb1fc4b9f977e75b9d4752ff9f33c7115d298468 image/jpeg 19コマ; sha256:d2151077bc47c2dd67d4cd72a1e8c96731f15bc0b7bc99aa1acd9b98d1810adb image/jpeg 20コマ; sha256:94dd3cf47fea8a6c9ddcb386083a3dea4426ed8af4e137db64328f729b9d9070 image/jpeg 21コマ
+- id: kanpo-18980622
+  kind: promulgation
+  title: 明治三十一年六月二十二日官報第四千四百九十二號（国立国会図書館デジタルコレクション pid/2947781）
+  uri: https://dl.ndl.go.jp/pid/2947781/1/1
+  glyphPreservation: preserved
+  fixed: sha256:63ee1036441b8a3e652b3c59fca5b432f60e8e2a3646866027a216c59cbc20fd image/jpeg 1コマ
+- id: transcription-m31
+  kind: other
+  title: Wikisource 官報（1898年06月21日）第10〜21コマの翻刻
+  uri: https://ja.wikisource.org/wiki/%E5%AE%98%E5%A0%B1_(1898%E5%B9%B406%E6%9C%8821%E6%97%A5)
+  glyphPreservation: unknown
+- id: jahis-m31
+  kind: other
+  title: 名古屋大学 法令データベース 民法第四編第五編（明治三十一年法律第九号）
+  uri: https://jahis.law.nagoya-u.ac.jp/lawdb/l/131a0009
+  glyphPreservation: unknown
+relations: []
+revisions:
+- id: q4pt7gpt
+  label: 制定時
+  origin: enactment
+  effective:
+    state: date
+    value: '1898-07-16'
+    raw: 明治三十一年七月十六日
+    precision: day
+    delegation:
+      raw: 此法律施行ノ期日ハ勅令ヲ以テ之ヲ定ム
+      evidence:
+      - source: kanpo-18980621
+        locator: 10コマ 法律第九號 制定文
+    determinedBy:
+      record:
+        id: qb53g6p458
+        label: 明治三十一年勅令第百二十三號
+      evidence:
+      - source: kanpo-18980622
+        locator: 1コマ 二八一頁 勅令第百二十三號「…明治三十一年法律第九號民法第四編第五編…ハ明治三十一年七月十六日ヨリ之ヲ施行ス」
+    evidence:
+    - source: kanpo-18980622
+      locator: 1コマ 二八一頁 勅令第百二十三號
+    verification:
+      state: confirmed
+  applicability:
+    state: unsurveyed
+  text:
+    status: complete
+    sources:
+    - source: kanpo-18980621
+      locator: 第10〜21コマ。法律第九號の制定文、別冊目次、第七百二十五條〜第千百四十六條。
+    glyphCheck: unverified
+    correctionsSurveyed:
+      state: unsurveyed
+      reason: 官報正誤は未調査
+    glyphNotes: versions/q4pt7gpt/glyphs.yaml
+  status: active
+coverage:
+  state: unconfirmed

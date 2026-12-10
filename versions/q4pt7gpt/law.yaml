@@ -1,0 +1,11 @@
+schemaVersion: loj/v1alpha3
+law:
+  id: rbxfmts7nw
+  title: 民法第四編第五編
+  type: act
+  number: 法律第九號
+  promulgatedAt: '1898-06-21'
+  language: ja
+documents:
+- path: main.md
+  parent: main
