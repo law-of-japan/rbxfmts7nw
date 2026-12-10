@@ -1,0 +1,93 @@
+[
+ {
+  "file": "kanpo-18980621-10.jpg",
+  "url": "https://dl.ndl.go.jp/api/iiif/2947780/R0000010/full/full/0/default.jpg",
+  "sha256": "2f6f3ae03e8081ec252d928cf12e6b78c1749f41471ee91322745050cbd95363",
+  "retrieved": "2026-12-10",
+  "note": "18960427-law-89のdocs/sourcesの画像と同じバイト列。最初に取得したときの記録がないため、2026-12-10に取り直して一致を確かめた日を取得日とする"
+ },
+ {
+  "file": "kanpo-18980621-11.jpg",
+  "url": "https://dl.ndl.go.jp/api/iiif/2947780/R0000011/full/full/0/default.jpg",
+  "sha256": "d1cd033b058278b538ca316832df19201bd696febab79c8ccdc8a605cd2ec47d",
+  "retrieved": "2026-12-10",
+  "note": "18960427-law-89のdocs/sourcesの画像と同じバイト列。最初に取得したときの記録がないため、2026-12-10に取り直して一致を確かめた日を取得日とする"
+ },
+ {
+  "file": "kanpo-18980621-12.jpg",
+  "url": "https://dl.ndl.go.jp/api/iiif/2947780/R0000012/full/full/0/default.jpg",
+  "sha256": "d7a7a6b509f2dab1b722210aa057981abbc9cab496be393127b9e1071572da74",
+  "retrieved": "2026-12-10",
+  "note": "18960427-law-89のdocs/sourcesの画像と同じバイト列。最初に取得したときの記録がないため、2026-12-10に取り直して一致を確かめた日を取得日とする"
+ },
+ {
+  "file": "kanpo-18980621-13.jpg",
+  "url": "https://dl.ndl.go.jp/api/iiif/2947780/R0000013/full/full/0/default.jpg",
+  "sha256": "af1d00b5b33772283331d887469c0999c296a9fd861fbc231cc2aaeba524f810",
+  "retrieved": "2026-12-10",
+  "note": "18960427-law-89のdocs/sourcesの画像と同じバイト列。最初に取得したときの記録がないため、2026-12-10に取り直して一致を確かめた日を取得日とする"
+ },
+ {
+  "file": "kanpo-18980621-14.jpg",
+  "url": "https://dl.ndl.go.jp/api/iiif/2947780/R0000014/full/full/0/default.jpg",
+  "sha256": "c35573cc45295bf886f127e4e4361672d1a24158a5dc3de41a8e1c132d2c65a6",
+  "retrieved": "2026-12-10",
+  "note": "18960427-law-89のdocs/sourcesの画像と同じバイト列。最初に取得したときの記録がないため、2026-12-10に取り直して一致を確かめた日を取得日とする"
+ },
+ {
+  "file": "kanpo-18980621-15.jpg",
+  "url": "https://dl.ndl.go.jp/api/iiif/2947780/R0000015/full/full/0/default.jpg",
+  "sha256": "534bc6bf846abbfb0612fe3a8616fd45bf60d1b5ced1c28a297bb1337ccb0db9",
+  "retrieved": "2026-12-10",
+  "note": "18960427-law-89のdocs/sourcesの画像と同じバイト列。最初に取得したときの記録がないため、2026-12-10に取り直して一致を確かめた日を取得日とする"
+ },
+ {
+  "file": "kanpo-18980621-16.jpg",
+  "url": "https://dl.ndl.go.jp/api/iiif/2947780/R0000016/full/full/0/default.jpg",
+  "sha256": "56f245f1d43c5406f15d17a91b81cc6026269f54f9a716bb1e773ee4a84d44e5",
+  "retrieved": "2026-12-10",
+  "note": "18960427-law-89のdocs/sourcesの画像と同じバイト列。最初に取得したときの記録がないため、2026-12-10に取り直して一致を確かめた日を取得日とする"
+ },
+ {
+  "file": "kanpo-18980621-17.jpg",
+  "url": "https://dl.ndl.go.jp/api/iiif/2947780/R0000017/full/full/0/default.jpg",
+  "sha256": "ec01380cce244717c2b749fc8bb1584151a16f127342e6d87d3de554dfde9fed",
+  "retrieved": "2026-12-10",
+  "note": "18960427-law-89のdocs/sourcesの画像と同じバイト列。最初に取得したときの記録がないため、2026-12-10に取り直して一致を確かめた日を取得日とする"
+ },
+ {
+  "file": "kanpo-18980621-18.jpg",
+  "url": "https://dl.ndl.go.jp/api/iiif/2947780/R0000018/full/full/0/default.jpg",
+  "sha256": "4fc693486e289a70ca78d0ebe08e38e2f10fb441b7f4b1af63153ae3420d9e85",
+  "retrieved": "2026-12-10",
+  "note": "18960427-law-89のdocs/sourcesの画像と同じバイト列。最初に取得したときの記録がないため、2026-12-10に取り直して一致を確かめた日を取得日とする"
+ },
+ {
+  "file": "kanpo-18980621-19.jpg",
+  "url": "https://dl.ndl.go.jp/api/iiif/2947780/R0000019/full/full/0/default.jpg",
+  "sha256": "67196c5180f2f8514ec353e1fb1fc4b9f977e75b9d4752ff9f33c7115d298468",
+  "retrieved": "2026-12-10",
+  "note": "18960427-law-89のdocs/sourcesの画像と同じバイト列。最初に取得したときの記録がないため、2026-12-10に取り直して一致を確かめた日を取得日とする"
+ },
+ {
+  "file": "kanpo-18980621-20.jpg",
+  "url": "https://dl.ndl.go.jp/api/iiif/2947780/R0000020/full/full/0/default.jpg",
+  "sha256": "d2151077bc47c2dd67d4cd72a1e8c96731f15bc0b7bc99aa1acd9b98d1810adb",
+  "retrieved": "2026-12-10",
+  "note": "18960427-law-89のdocs/sourcesの画像と同じバイト列。最初に取得したときの記録がないため、2026-12-10に取り直して一致を確かめた日を取得日とする"
+ },
+ {
+  "file": "kanpo-18980621-21.jpg",
+  "url": "https://dl.ndl.go.jp/api/iiif/2947780/R0000021/full/full/0/default.jpg",
+  "sha256": "94dd3cf47fea8a6c9ddcb386083a3dea4426ed8af4e137db64328f729b9d9070",
+  "retrieved": "2026-12-10",
+  "note": "18960427-law-89のdocs/sourcesの画像と同じバイト列。最初に取得したときの記録がないため、2026-12-10に取り直して一致を確かめた日を取得日とする"
+ },
+ {
+  "file": "kanpo-18980622-1.jpg",
+  "url": "https://dl.ndl.go.jp/api/iiif/2947781/R0000001/full/full/0/default.jpg",
+  "sha256": "63ee1036441b8a3e652b3c59fca5b432f60e8e2a3646866027a216c59cbc20fd",
+  "retrieved": "2026-12-10",
+  "note": "18960427-law-89のdocs/sourcesの画像と同じバイト列。最初に取得したときの記録がないため、2026-12-10に取り直して一致を確かめた日を取得日とする"
+ }
+]
